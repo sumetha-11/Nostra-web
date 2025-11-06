@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nostraa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+
+<nav class="navbar">
+    <h1>Nostraa</h1>
+    <div class="navbar-links">
+      <p class="navbar-link"><a href="index.html">Home</a></p>
+      <p class="navbar-link"><a href="collection.html">Collections</a></p>
+      <p class="navbar-link"><a href="contact.html">Contact</a></p>
+      
+
+    </div>
+
+
+    <div class="navbar-menu-toggle" onclick="showNavbar()">
+     <i class="fa-solid fa-sliders"></i>
+    </div>
+</nav>
+
+<div class="side-navbar">
+  <p style="text-align: right;" onclick="closeNavbar()">
+<i class="fa-solid fa-xmark"></i>
+  </p>
+
+  <div class="side-navbar-links">
+      <p class="side-navbar-link"><a href="index.html">Home</a></p>
+      <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+      <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+      
+
+    </div>
+</div>
+
+<!--product-->
+<div class="product-section">
+    <form class="product-search">
+        <input type="text" id="serach"  placeholder="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </form>
+    <div class="products" id="products">
+        <div class="products-box">
+        <img src="https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d2hpdGUlMjBzaGlydHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000"  width="200" height="200">
+        <p>white shirt</p>
+    </div>
+
+    <div class="products-box">
+        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YmxhY2slMjBzaGlydHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000"  width="200" height="200">
+        <p>black shirt</p>
+    </div>
+
+    <div class="products-box">
+        <img src="https://images.unsplash.com/photo-1571427387035-ce93b800ddc2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cmVkc2hpcnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=1000"  width="200" height="200">
+        <p>red shirt</p>
+    </div>
+
+    <div class="products" id="product">
+        <div class="products-box">
+        <img src="https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d2hpdGUlMjBzaGlydHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000"  width="200" height="200">
+        <p>white shirt</p>
+    </div>
+
+    <div class="products-box">
+        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YmxhY2slMjBzaGlydHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000"  width="200" height="200">
+        <p>black shirt</p>
+    </div>
+
+    <div class="products-box">
+        <img src="https://images.unsplash.com/photo-1571427387035-ce93b800ddc2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cmVkc2hpcnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=1000"  width="200" height="200">
+        <p>red shirt</p>
+    </div>
+     <div class="products-box">
+        <img src="https://images.unsplash.com/photo-1571427387035-ce93b800ddc2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cmVkc2hpcnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=1000"  width="200" height="200">
+        <p>red shirt</p>
+    </div>
+     <div class="products-box">
+        <img src="https://images.unsplash.com/photo-1571427387035-ce93b800ddc2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cmVkc2hpcnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=1000"  width="200" height="200">
+        <p>red shirt</p>
+    </div>
+</div>
+</div>
+
+
+
+
+<!--footer-->
+<div class="footer">
+  <div class="footer-container">
+    <div class="footer-box-1">
+      <h2 class="headingtext">Nostra</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, voluptatem praesentium. Mollitia enim officia eius magnam fuga eligendi saepe placeat!</p>
+      <div class="footer-icon-container">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="collection.js"></script>
+
+  </body>
+</html>
